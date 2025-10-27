@@ -3,10 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO FIX: Updated Title -->
+    <!-- SEO Meta Tags -->
     <title>Unified Availability | Free Google & Outlook Calendar Sync Tool</title>
-    <!-- SEO FIX: Added Meta Description -->
     <meta name="description" content="Stop double-bookings. Unified Availability is a free tool that syncs your Google, Outlook, and M365 calendars into one simple, accurate view.">
     
     <script src="https://cdn.tailwindcss.com"></script>
@@ -37,6 +35,16 @@
         .fade-in-up-2 { animation-delay: 0.2s; }
         .fade-in-up-3 { animation-delay: 0.3s; }
         .fade-in-up-4 { animation-delay: 0.4s; }
+
+        /* Custom style for the browser mockup */
+        .browser-mockup {
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        .dark .browser-mockup {
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
     </style>
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-gray-900 dark:text-slate-200 transition-colors duration-300">
@@ -53,7 +61,9 @@
 
         <!-- Section 1: Hero -->
         <section class="relative min-h-screen flex items-center justify-center py-20 px-4 sm:px-6 lg:px-8">
-            <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-100 to-slate-50 dark:from-gray-800 dark:to-gray-900 -z-10"></div>
+            <!-- Vibrant Gradient Background -->
+            <div class="absolute inset-0 bg-gradient-to-b from-white via-blue-50 to-slate-50 dark:from-gray-800 dark:via-gray-900 dark:to-gray-900 -z-10"></div>
+            
             <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <div class="text-center lg:text-left">
                     <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white fade-in-up">
@@ -64,73 +74,72 @@
                         Accurately sync your Google, Outlook, and Microsoft 365 calendars to calculate your true free/busy time. Stop the chaos, reclaim your focus.
                     </p>
                     <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start fade-in-up fade-in-up-2">
-                        <!-- === UPDATE HERE === -->
-                        <!-- Replace this href with your *actual* Netlify app URL -->
-                        <a href="https://unified-availability.netlify.app" class="inline-block w-full sm:w-auto text-center text-lg font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg px-8 py-4 shadow-lg transform hover:scale-105 transition-all duration-300">
+                        <!-- Updated CTA Button -->
+                        <a href="https://unified-availability.netlify.app" class="inline-block w-full sm:w-auto text-center text-lg font-semibold text-white bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 rounded-lg px-8 py-4 shadow-lg transform hover:scale-105 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:focus:ring-blue-800">
                             Start Syncing for Free
                         </a>
-                        <!-- === END UPDATE === -->
                     </div>
                     <p class="mt-4 text-sm text-slate-500 dark:text-slate-400 fade-in-up fade-in-up-3">
                         Connect Google & Microsoft. No credit card required.
                     </p>
                 </div>
+                
+                <!-- NEW Hero Visual: App Mockup -->
                 <div class="fade-in-up fade-in-up-3">
-                    <!-- Visual Requirement: Unified Availability Dashboard Graphic -->
-                    <div class="relative w-full max-w-lg mx-auto lg:max-w-none">
-                        <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
-                            <defs>
-                                <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
-                                    <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
-                                    <feOffset dx="2" dy="2" result="offsetblur"/>
-                                    <feComponentTransfer>
-                                        <feFuncA type="linear" slope="0.2"/>
-                                    </feComponentTransfer>
-                                    <feMerge>
-                                        <feMergeNode/>
-                                        <feMergeNode in="SourceGraphic"/>
-                                    </feMerge>
-                                </filter>
-                            </defs>
-                            
-                            <!-- Cluttered Calendars -->
-                            <g transform="translate(20, 30)">
-                                <rect width="80" height="50" rx="5" fill="#FFF" class="dark:fill-gray-700" filter="url(#shadow)"/>
-                                <rect x="5" y="5" width="20" height="15" fill="#DB4437" rx="2"/>
-                                <rect x="30" y="25" width="30" height="10" fill="#4285F4" rx="2"/>
-                                <rect x="55" y="5" width="15" height="15" fill="#F4B400" rx="2"/>
-                                <rect x="5" y="30" width="10" height="15" fill="#0F9D58" rx="2"/>
-                            </g>
-                             <g transform="translate(20, 100)">
-                                <rect width="80" height="50" rx="5" fill="#FFF" class="dark:fill-gray-700" filter="url(#shadow)"/>
-                                <rect x="5" y="5" width="15" height="25" fill="#0078D4" rx="2"/>
-                                <rect x="25" y="10" width="25" height="10" fill="#0078D4" rx="2"/>
-                                <rect x="55" y="20" width="20" height="20" fill="#0078D4" rx="2"/>
-                            </g>
-                             <g transform="translate(20, 170)">
-                                <rect width="80" height="50" rx="5" fill="#FFF" class="dark:fill-gray-700" filter="url(#shadow)"/>
-                                <rect x="5" y="10" width="20" height="10" fill="#7FBA00" rx="2"/>
-                                <rect x="30" y="25" width="40" height="15" fill="#F25022" rx="2"/>
-                                <rect x="10" y="30" width="15" height="15" fill="#00A4EF" rx="2"/>
-                            </g>
-
-                            <!-- Syncing Lines -->
-                            <path d="M 105 55 Q 150 75, 185 125" stroke="#94a3b8" stroke-width="2" fill="none" stroke-dasharray="4"/>
-                            <path d="M 105 125 Q 140 125, 185 125" stroke="#94a3b8" stroke-width="2" fill="none" stroke-dasharray="4"/>
-                            <path d="M 105 195 Q 150 175, 185 125" stroke="#94a3b8" stroke-width="2" fill="none" stroke-dasharray="4"/>
-
-                            <!-- Clean, Organized Calendar -->
-                            <g transform="translate(190, 25)">
-                                <rect width="190" height="200" rx="8" fill="#FFF" class="dark:fill-gray-700" filter="url(#shadow)"/>
-                                <rect x="10" y="10" width="170" height="20" fill="#f1f5f9" class="dark:fill-gray-600" rx="4"/>
-                                <rect x="10" y="40" width="80" height="30" fill="#ecfccb" class="dark:fill-lime-900" rx="4"/>
-                                <rect x="100" y="40" width="80" height="50" fill="#dbeafe" class="dark:fill-blue-900" rx="4"/>
-                                <rect x="10" y="80" width="80" height="50" fill="#dbeafe" class="dark:fill-blue-900" rx="4"/>
-                                <rect x="10" y="140" width="170" height="50" fill="#fee2e2" class="dark:fill-red-900" rx="4"/>
-                            </g>
-                        </svg>
+                    <div class="relative w-full max-w-2xl mx-auto lg:max-w-none">
+                        <div class="browser-mockup rounded-2xl overflow-hidden bg-white dark:bg-gray-800">
+                            <!-- Browser bar -->
+                            <div class="h-10 flex items-center gap-2 px-4 bg-slate-100 dark:bg-gray-700">
+                                <span class="w-3 h-3 bg-red-400 rounded-full"></span>
+                                <span class="w-3 h-3 bg-yellow-400 rounded-full"></span>
+                                <span class="w-3 h-3 bg-green-400 rounded-full"></span>
+                            </div>
+                            <!-- App UI Mockup -->
+                            <div class="flex p-4 min-h-[350px]">
+                                <!-- Time Column -->
+                                <div class="w-16 text-xs text-right pr-2 text-slate-400 dark:text-gray-500 space-y-6 pt-2">
+                                    <div class="h-12">9:00 AM</div>
+                                    <div class="h-12">10:00 AM</div>
+                                    <div class="h-12">11:00 AM</div>
+                                    <div class="h-12">12:00 PM</div>
+                                </div>
+                                <!-- Calendar Grid -->
+                                <div class="flex-1 grid grid-cols-3 gap-2">
+                                    <!-- Day 1 -->
+                                    <div class="relative">
+                                        <div class="absolute top-0 left-0 right-0 p-2 rounded-lg bg-blue-100 dark:bg-blue-900 border border-blue-200 dark:border-blue-700" style="height: 140px;">
+                                            <div class="font-semibold text-blue-800 dark:text-blue-200 text-sm">Client Call</div>
+                                            <div class="text-xs text-blue-600 dark:text-blue-300">9:00 - 11:00</div>
+                                        </div>
+                                        <div class="absolute left-0 right-0 p-2 rounded-lg bg-gray-100 dark:bg-gray-700 border border-gray-200 dark:border-gray-600" style="top: 150px; height: 100px;">
+                                            <div class="font-semibold text-gray-800 dark:text-gray-200 text-sm">Focus Time</div>
+                                            <div class="text-xs text-gray-600 dark:text-gray-300">11:15 - 12:45</div>
+                                        </div>
+                                    </div>
+                                    <!-- Day 2 -->
+                                    <div class="relative">
+                                        <div class="absolute top-0 left-0 right-0 p-2 rounded-lg bg-green-100 dark:bg-green-900 border border-green-200 dark:border-green-700" style="top: 30px; height: 100px;">
+                                            <div class="font-semibold text-green-800 dark:text-green-200 text-sm">Team Sync</div>
+                                            <div class="text-xs text-green-600 dark:text-green-300">9:30 - 11:00</div>
+                                        </div>
+                                    </div>
+                                    <!-- Day 3 -->
+                                    <div class="relative">
+                                        <div class="absolute top-0 left-0 right-0 p-2 rounded-lg bg-orange-100 dark:bg-orange-900 border border-orange-200 dark:border-orange-700" style="height: 80px;">
+                                            <div class="font-semibold text-orange-800 dark:text-orange-200 text-sm">Planning</div>
+                                            <div class="text-xs text-orange-600 dark:text-orange-300">9:00 - 10:15</div>
+                                        </div>
+                                        <div class="absolute left-0 right-0 p-2 rounded-lg bg-red-100 dark:bg-red-900 border border-red-200 dark:border-red-700" style="top: 90px; height: 50px;">
+                                            <div class="font-semibold text-red-800 dark:text-red-200 text-sm">Project Deadline</div>
+                                            <div class="text-xs text-red-600 dark:text-red-300">10:30 - 11:15</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
+                <!-- End NEW Hero Visual -->
             </div>
         </section>
 
@@ -143,15 +152,15 @@
                 </div>
                 <div class="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
                     <!-- Block A: Absolute Accuracy -->
-                    <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg fade-in-up fade-in-up-1">
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg fade-in-up fade-in-up-1 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
                         <div class="flex items-center justify-center h-12 w-12 rounded-full bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-400">
-                           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
                         </div>
                         <h3 class="mt-6 text-xl font-bold text-slate-900 dark:text-white">Absolute Accuracy</h3>
                         <p class="mt-2 text-base text-slate-600 dark:text-slate-300">Never worry about double bookings or sync errors again. Our **Multi-Calendar Synchronization Engine** handles all the cross-referencing for you.</p>
                     </div>
                     <!-- Block B: Workflow Control -->
-                    <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg fade-in-up fade-in-up-2">
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg fade-in-up fade-in-up-2 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
                         <div class="flex items-center justify-center h-12 w-12 rounded-full bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-400">
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" /></svg>
                         </div>
@@ -159,7 +168,7 @@
                         <p class="mt-2 text-base text-slate-600 dark:text-slate-300">Stop wasting time switching tabs. Access your full schedule instantly in a single, dedicated **Unified Availability Dashboard** and eliminate browser clutter.</p>
                     </div>
                     <!-- Block C: Protect Your Focus -->
-                    <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg fade-in-up fade-in-up-3">
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg fade-in-up fade-in-up-3 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
                         <div class="flex items-center justify-center h-12 w-12 rounded-full bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-400">
                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
                         </div>
@@ -180,7 +189,12 @@
                 <div class="mt-16 space-y-12">
                         <!-- Step 1 -->
                     <div class="flex flex-col md:flex-row items-start gap-8 fade-in-up fade-in-up-1">
-                        <div class="flex-shrink-0 flex items-center justify-center h-16 w-16 text-3xl font-bold text-blue-600 dark:text-blue-400 bg-blue-100 dark:bg-gray-700 rounded-full">1</div>
+                        <!-- Updated Icon -->
+                        <div class="flex-shrink-0 flex items-center justify-center h-16 w-16 text-blue-600 dark:text-blue-400 bg-blue-100 dark:bg-gray-700 rounded-2xl">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                              <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.102 1.101" />
+                            </svg>
+                        </div>
                         <div>
                             <h3 class="text-2xl font-bold text-slate-900 dark:text-white">Connect Securely</h3>
                             <p class="mt-2 text-lg text-slate-600 dark:text-slate-300">Effortlessly link all your calendars in seconds. We use secure OAuth 2.0 to connect to the Google Calendar and Microsoft Graph APIs, making the integration chore a thing of the past.</p>
@@ -188,7 +202,12 @@
                     </div>
                         <!-- Step 2 -->
                     <div class="flex flex-col md:flex-row items-start gap-8 fade-in-up fade-in-up-2">
-                        <div class="flex-shrink-0 flex items-center justify-center h-16 w-16 text-3xl font-bold text-blue-600 dark:text-blue-400 bg-blue-100 dark:bg-gray-700 rounded-full">2</div>
+                        <!-- Updated Icon -->
+                        <div class="flex-shrink-0 flex items-center justify-center h-16 w-16 text-blue-600 dark:text-blue-400 bg-blue-100 dark:bg-gray-700 rounded-2xl">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m-15.357-2a8.001 8.001 0 0015.357 2m0 0H15" />
+                            </svg>
+                        </div>
                         <div>
                             <h3 class="text-2xl font-bold text-slate-900 dark:text-white">Sync & Calculate</h3>
                             <p class="mt-2 text-lg text-slate-600 dark:text-slate-300">Our engine instantly merges events from all your calendars to calculate your true, accurate availability. No more manual checks or mental gymnastics.</p>
@@ -196,7 +215,12 @@
                     </div>
                         <!-- Step 3 -->
                     <div class="flex flex-col md:flex-row items-start gap-8 fade-in-up fade-in-up-3">
-                        <div class="flex-shrink-0 flex items-center justify-center h-16 w-16 text-3xl font-bold text-blue-600 dark:text-blue-400 bg-blue-100 dark:bg-gray-700 rounded-full">3</div>
+                        <!-- Updated Icon -->
+                        <div class="flex-shrink-0 flex items-center justify-center h-16 w-16 text-blue-600 dark:text-blue-400 bg-blue-100 dark:bg-gray-700 rounded-2xl">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                              <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                            </svg>
+                        </div>
                         <div>
                             <h3 class="text-2xl font-bold text-slate-900 dark:text-white">Set Your Boundaries</h3>
                             <p class="mt-2 text-lg text-slate-600 dark:text-slate-300">Define your rules for "Focus Time" or "Family Time" and watch as the app automatically creates a Cross-Calendar Block, protecting your most valuable hours.</p>
@@ -233,7 +257,7 @@
         </section>
 
         <!-- Section 5: Testimonials -->
-        <section class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-slate-100 dark:bg-gray-800">
+        <section class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-slate-100 to-blue-50 dark:from-gray-800 dark:to-gray-900">
             <div class="max-w-4xl mx-auto">
                 <h2 class="text-center text-3xl font-extrabold text-slate-900 dark:text-white sm:text-4xl">Don’t just take our word for it.</h2>
                 <div class="mt-12 space-y-12">
@@ -268,12 +292,9 @@
             <div class="max-w-2xl mx-auto text-center">
                  <h2 class="text-3xl font-extrabold text-slate-900 dark:text-white sm:text-4xl">Smarter, simpler scheduling.</h2>
                  <div class="mt-8">
-                     <!-- === UPDATE HERE === -->
-                     <!-- Replace this href with your *actual* Netlify app URL -->
-                    <a href="https://unified-availability.netlify.app" class="inline-block w-full sm:w-auto text-center text-lg font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg px-8 py-4 shadow-lg transform hover:scale-105 transition-all duration-300">
+                    <a href="https://unified-availability.netlify.app" class="inline-block w-full sm:w-auto text-center text-lg font-semibold text-white bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 rounded-lg px-8 py-4 shadow-lg transform hover:scale-105 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:focus:ring-blue-800">
                         Get Started Free
                     </a>
-                    <!-- === END UPDATE === -->
                  </div>
             </div>
         </section>
